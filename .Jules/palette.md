@@ -1,0 +1,3 @@
+## 2024-03-24 - Missing form labels in standard templates
+**Learning:** This app's Thymeleaf templates often rely on raw text descriptions preceding input fields without semantic `<label>` elements or associative IDs, hampering screen reader accessibility and making inputs harder to click.
+**Action:** Always ensure HTML forms include `<label>` elements with valid `for` attributes that map strictly to the `id` of standard input elements to enable proper accessible navigation.

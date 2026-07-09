@@ -19,9 +19,15 @@
 
     <h2>Search Products (Conceptual SQLi Demo)</h2>
     <form action="/products/search_vulnerable_sqli" method="get">
-        Category: <input type="text" name="category" value="Electronics">
-        Sort Field: <input type="text" name="sortField" value="name">
-        Sort Direction: <input type="text" name="sortDir" value="ASC">
+        <label for="category">Category:</label>
+        <input type="text" id="category" name="category" value="Electronics">
+
+        <label for="sortField">Sort Field:</label>
+        <input type="text" id="sortField" name="sortField" value="name">
+
+        <label for="sortDir">Sort Direction:</label>
+        <input type="text" id="sortDir" name="sortDir" value="ASC">
+
         <input type="submit" value="Search (Potentially Vulnerable SQLi)">
     </form>
     <p><small>Note: The backend repository method for this search is currently safe due to named parameters.
